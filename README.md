@@ -9,7 +9,7 @@ This app allows users to input their weight and height, then calculates their BM
 •	User-friendly interface powered by Streamlit
  Installation & Setup
 1. Clone the repository:
-git clone https://github.com/your-username/bmi-calculator.git
+git clone https://github.com/lekileki-0329/bmi-calculator.git
 cd bmi-calculator
 2. Create and activate a virtual environment (optional but recommended):
 python -m venv venv
